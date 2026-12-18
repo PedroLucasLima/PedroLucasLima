@@ -35,6 +35,43 @@
 
 </div>
 
+## Painéis do perfil
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img alt="Atividade recente no GitHub" src="profile/cards/about-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img alt="Tecnologias utilizadas" src="profile/cards/stack-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img alt="Estatísticas públicas do GitHub" src="profile/cards/stats-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <img alt="Distribuição de linguagens nos repositórios públicos" src="profile/cards/languages-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img alt="Visualização ilustrativa da atividade recente" src="profile/cards/streak-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">
+  <img alt="Projetos em destaque" src="profile/cards/projects-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <img alt="Atualização dos cartões do perfil" src="profile/cards/footer-light.svg" width="100%">
+</picture>
+
 ## Projetos em destaque
 
 <div align="center">
