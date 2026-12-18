@@ -1,11 +1,21 @@
 {
   "username": "PedroLucasLima",
-  "fetchedAt": "2026-12-18T03:01:02.243Z",
+  "fetchedAt": "2026-12-18T03:07:05.501Z",
   "publicRepos": 12,
   "followers": 1,
   "following": 3,
   "publicEvents": 8,
   "commits": [
+    {
+      "sha": "9a146a9",
+      "message": "fix: make profile README responsive and compact",
+      "date": "2026-12-18T03:06:54Z"
+    },
+    {
+      "sha": "b675106",
+      "message": "chore: refresh profile cards",
+      "date": "2026-12-18T03:01:02Z"
+    },
     {
       "sha": "0ed9493",
       "message": "feat: redesign profile README with pixel art city banner",
@@ -25,16 +35,6 @@
       "sha": "7210ddc",
       "message": "feat: add pixel art profile avatar",
       "date": "2026-12-18T02:53:24Z"
-    },
-    {
-      "sha": "e34c065",
-      "message": "chore: refresh profile cards",
-      "date": "2026-12-18T02:46:43Z"
-    },
-    {
-      "sha": "d4d25ab",
-      "message": "Show generated profile cards in README",
-      "date": "2026-12-18T02:46:23Z"
     }
   ],
   "eventTypes": {
