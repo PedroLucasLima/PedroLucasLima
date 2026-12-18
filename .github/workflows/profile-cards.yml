@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "profile/**"
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
       - "README.md"
       - ".github/workflows/profile-cards.yml"
 permissions:
@@ -18,7 +20,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node profile/fetch.mjs
+      - name: Fetch public GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
       - run: node profile/render.mjs
       - name: Commit generated cards
         run: |
