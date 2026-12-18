@@ -1,0 +1,43 @@
+{
+  "username": "PedroLucasLima",
+  "fetchedAt": "2026-12-18T02:44:32.502Z",
+  "publicRepos": 12,
+  "followers": 1,
+  "following": 3,
+  "publicEvents": 8,
+  "eventTypes": {
+    "PullRequestEvent": 1,
+    "ForkEvent": 1,
+    "PushEvent": 5,
+    "CreateEvent": 1
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "percent": 76.5
+    },
+    {
+      "name": "JavaScript",
+      "percent": 12.2
+    },
+    {
+      "name": "HTML",
+      "percent": 9
+    },
+    {
+      "name": "CSS",
+      "percent": 1.7
+    },
+    {
+      "name": "Shell",
+      "percent": 0.6
+    }
+  ],
+  "projects": [
+    {
+      "name": "trabalho-trilhas-django",
+      "url": "https://github.com/PedroLucasLima/trabalho-trilhas-django",
+      "description": "Projeto pessoal"
+    }
+  ]
+}
