@@ -1,0 +1,12 @@
+{
+  "username": "PedroLucasLima",
+  "displayName": "PEDRO",
+  "role": "Desenvolvedor em formação",
+  "location": "Brasil",
+  "accent": "#E1141A",
+  "stack": ["Python", "Django", "Django REST Framework", "JavaScript", "TypeScript", "HTML", "CSS", "Git", "Docker"],
+  "projects": [
+    {"name":"trabalho-trilhas-django","url":"https://github.com/PedroLucasLima/trabalho-trilhas-django","description":"API REST de finanças pessoais desenvolvida com Django e Django REST Framework."},
+    {"name":"universo-if-avalia","url":"https://github.com/PedroLucasLima/universo-if-avalia","description":"Protótipo de avaliação de projetos acadêmicos."}
+  ]
+}
