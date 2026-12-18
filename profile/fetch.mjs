@@ -10,10 +10,11 @@ async function get(url) {
   return response.json();
 }
 
-const [user, repos, events] = await Promise.all([
+const [user, repos, events, commits] = await Promise.all([
   get(`https://api.github.com/users/${username}`),
   get(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`),
-  get(`https://api.github.com/users/${username}/events/public?per_page=100`)
+  get(`https://api.github.com/users/${username}/events/public?per_page=100`),
+  get(`https://api.github.com/repos/${username}/${username}/commits?per_page=6`)
 ]);
 const languages = {};
 for (const repo of repos.filter(r => !r.fork)) {
@@ -26,6 +27,7 @@ const stats = {
   username, fetchedAt: new Date().toISOString(),
   publicRepos: user.public_repos, followers: user.followers, following: user.following,
   publicEvents: events.length,
+  commits: commits.map(c => ({sha:c.sha.slice(0,7), message:c.commit.message.split("\\n")[0], date:c.commit.author.date})),
   eventTypes: events.reduce((a,e)=>(a[e.type]=(a[e.type]||0)+1,a),{}),
   languages: languageShare.slice(0,6),
   projects: repos.filter(r=>["trabalho-trilhas-django","universo-if-avalia"].includes(r.name)).map(r=>({name:r.name,url:r.html_url,description:r.description||"Projeto pessoal"}))
