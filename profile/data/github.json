@@ -1,11 +1,16 @@
 {
   "username": "PedroLucasLima",
-  "fetchedAt": "2026-12-18T03:07:05.501Z",
-  "publicRepos": 12,
+  "fetchedAt": "2026-12-18T09:44:26.650Z",
+  "publicRepos": 13,
   "followers": 1,
   "following": 3,
   "publicEvents": 8,
   "commits": [
+    {
+      "sha": "fb599ea",
+      "message": "chore: refresh profile cards",
+      "date": "2026-12-18T03:07:05Z"
+    },
     {
       "sha": "9a146a9",
       "message": "fix: make profile README responsive and compact",
@@ -30,11 +35,6 @@
       "sha": "fd9ab19",
       "message": "chore: refresh profile cards",
       "date": "2026-12-18T02:53:42Z"
-    },
-    {
-      "sha": "7210ddc",
-      "message": "feat: add pixel art profile avatar",
-      "date": "2026-12-18T02:53:24Z"
     }
   ],
   "eventTypes": {
@@ -46,23 +46,23 @@
   "languages": [
     {
       "name": "Python",
-      "percent": 76.5
-    },
-    {
-      "name": "JavaScript",
-      "percent": 12.2
+      "percent": 69.1
     },
     {
       "name": "HTML",
-      "percent": 9
+      "percent": 15.4
+    },
+    {
+      "name": "JavaScript",
+      "percent": 13.5
     },
     {
       "name": "CSS",
-      "percent": 1.7
+      "percent": 1.5
     },
     {
       "name": "Shell",
-      "percent": 0.6
+      "percent": 0.5
     }
   ],
   "projects": [
