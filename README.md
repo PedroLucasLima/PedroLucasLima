@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="profile/pedro-pixel-avatar.jpg" width="180" alt="Pedro em pixel art">
+
 # PEDRO
 
 **Desenvolvedor em formação · Python · Django · JavaScript**
