@@ -1,11 +1,16 @@
 {
   "username": "PedroLucasLima",
-  "fetchedAt": "2026-12-18T09:44:26.650Z",
+  "fetchedAt": "2026-12-19T09:19:51.373Z",
   "publicRepos": 13,
   "followers": 1,
   "following": 3,
-  "publicEvents": 8,
+  "publicEvents": 35,
   "commits": [
+    {
+      "sha": "c3d835a",
+      "message": "chore: refresh profile cards",
+      "date": "2026-12-18T09:44:26Z"
+    },
     {
       "sha": "fb599ea",
       "message": "chore: refresh profile cards",
@@ -30,35 +35,30 @@
       "sha": "fed807a",
       "message": "fix: upload optimized pixel art avatar",
       "date": "2026-12-18T02:54:34Z"
-    },
-    {
-      "sha": "fd9ab19",
-      "message": "chore: refresh profile cards",
-      "date": "2026-12-18T02:53:42Z"
     }
   ],
   "eventTypes": {
+    "PushEvent": 30,
+    "CreateEvent": 3,
     "PullRequestEvent": 1,
-    "ForkEvent": 1,
-    "PushEvent": 5,
-    "CreateEvent": 1
+    "ForkEvent": 1
   },
   "languages": [
     {
       "name": "Python",
-      "percent": 69.1
-    },
-    {
-      "name": "HTML",
-      "percent": 15.4
-    },
-    {
-      "name": "JavaScript",
-      "percent": 13.5
+      "percent": 59.1
     },
     {
       "name": "CSS",
-      "percent": 1.5
+      "percent": 14.1
+    },
+    {
+      "name": "HTML",
+      "percent": 13.2
+    },
+    {
+      "name": "JavaScript",
+      "percent": 13.1
     },
     {
       "name": "Shell",
