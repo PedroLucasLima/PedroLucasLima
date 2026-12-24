@@ -1,11 +1,16 @@
 {
   "username": "PedroLucasLima",
-  "fetchedAt": "2026-12-23T10:15:02.287Z",
+  "fetchedAt": "2026-12-24T10:32:04.297Z",
   "publicRepos": 13,
   "followers": 1,
   "following": 3,
-  "publicEvents": 95,
+  "publicEvents": 96,
   "commits": [
+    {
+      "sha": "f7734d6",
+      "message": "chore: refresh profile cards",
+      "date": "2026-12-23T10:15:02Z"
+    },
     {
       "sha": "23e9902",
       "message": "chore: refresh profile cards",
@@ -30,35 +35,30 @@
       "sha": "c3d835a",
       "message": "chore: refresh profile cards",
       "date": "2026-12-18T09:44:26Z"
-    },
-    {
-      "sha": "fb599ea",
-      "message": "chore: refresh profile cards",
-      "date": "2026-12-18T03:07:05Z"
     }
   ],
   "eventTypes": {
+    "PullRequestEvent": 2,
     "PushEvent": 89,
     "CreateEvent": 4,
-    "PullRequestEvent": 1,
     "ForkEvent": 1
   },
   "languages": [
     {
       "name": "Python",
-      "percent": 55.7
-    },
-    {
-      "name": "JavaScript",
-      "percent": 15.8
+      "percent": 52.7
     },
     {
       "name": "CSS",
-      "percent": 15.6
+      "percent": 22.4
     },
     {
       "name": "HTML",
       "percent": 12.4
+    },
+    {
+      "name": "JavaScript",
+      "percent": 12
     },
     {
       "name": "Shell",
