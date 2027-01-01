@@ -1,11 +1,16 @@
 {
   "username": "PedroLucasLima",
-  "fetchedAt": "2026-12-31T11:08:05.150Z",
+  "fetchedAt": "2027-01-01T11:14:20.994Z",
   "publicRepos": 13,
   "followers": 1,
   "following": 3,
   "publicEvents": 100,
   "commits": [
+    {
+      "sha": "2b45f27",
+      "message": "chore: refresh profile cards",
+      "date": "2026-12-31T11:08:05Z"
+    },
     {
       "sha": "d51447a",
       "message": "chore: refresh profile cards",
@@ -30,11 +35,6 @@
       "sha": "8b057fe",
       "message": "chore: refresh profile cards",
       "date": "2026-12-26T10:10:26Z"
-    },
-    {
-      "sha": "64dba39",
-      "message": "chore: refresh profile cards",
-      "date": "2026-12-25T10:42:03Z"
     }
   ],
   "eventTypes": {
